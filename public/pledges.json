@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Asha",
+    "date": "2025-01-10",
+    "state": "Tamil Nadu",
+    "profile": "Student",
+    "love": 3
+  },
+  {
+    "id": 2,
+    "name": "Vikram",
+    "date": "2025-02-05",
+    "state": "Kerala",
+    "profile": "Working Professional",
+    "love": 2
+  },
+  {
+    "id": 3,
+    "name": "Meera",
+    "date": "2025-03-20",
+    "state": "Karnataka",
+    "profile": "Student",
+    "love": 4
+  }
+]
